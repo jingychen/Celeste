@@ -71,10 +71,15 @@
   "poster": "/images/uploads/narcissus-poster-1-.png",
   "featured": false,
   "date": "Oct 8 — Nov 8, 2026",
-  "status": "upcoming",
+  "status": "past",
   "location": "Online",
   "virtualOpen": true,
   "title": "The Narcissus  Protocol",
-  "images": [],
+  "images": [
+    "/images/uploads/space1.jpg",
+    "/images/uploads/space2.jpg",
+    "/images/uploads/space3.jpg",
+    "/images/uploads/space4.jpg"
+  ],
   "description": "This group show focuses on how social media algorithms create a \"digital Narcissus.\" The exhibition questions whether our \"self\" is just a feedback loop generated to keep us scrolling."
 }
