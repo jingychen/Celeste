@@ -1,7 +1,7 @@
 {
-  "applyNowUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdVrHm6oGR713gWE5AQoyYznbnN0TJPfcOjrKHTf1nJ56wGcA/viewform?usp=publish-editor",
-  "openCallEnabled": false,
-  "openCallPoster": "/images/uploads/group-8-2-.png",
-  "openCallDeadline": "20 Sep 2026",
+  "applyNowUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdeJVdIeCLoGuqLxqOlLz3TxW-_nv6P8FNyoBuEmh94qV685g/viewform?usp=dialog",
+  "openCallEnabled": true,
+  "openCallPoster": "/images/uploads/group-59.png",
+  "openCallDeadline": "31 Dec 2026",
   "interviewApplyUrl": "https://docs.google.com/forms/d/e/1FAIpQLScrsnxnpL8KGZNJ1pi_A0FzMhzxsHbFd61BKp-OsOZogbKjGA/viewform?usp=dialog"
 }
